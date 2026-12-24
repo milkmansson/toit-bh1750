@@ -1,10 +1,12 @@
+sdk: ^2.0.0-alpha.188
 prefixes:
-  bh1750: ..
-  ema: toit-ema
+  bh1750: toit-bh1750
 packages:
-  ..:
+  github.com/milkmansson/toit-ema-1:
+    hash: 3acf28cde4c2b99c36424d23663d58d1479dc316
+    url: github.com/milkmansson/toit-ema
+    version: 1.2.0
+  toit-bh1750:
     path: ..
     prefixes:
-      ema: toit-ema
-  toit-ema:
-    path: ../../toit-ema
+      ema: github.com/milkmansson/toit-ema-1

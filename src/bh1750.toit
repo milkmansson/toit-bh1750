@@ -82,7 +82,7 @@ class Bh1750:
   constructor device/serial.Device --logger/log.Logger=log.default:
     logger_ = logger.with-name "bh1750"
     dev_ = device
-    ema_ = Ema --alpha=AUTORANGING-ALPHA
+    ema_ = Ema AUTORANGING-ALPHA
     recalculate-wait-time-ms_
     power-on
     reset

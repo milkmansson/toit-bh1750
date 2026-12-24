@@ -5,4 +5,4 @@ environment:
 dependencies:
   ema:
     url: github.com/milkmansson/toit-ema
-    version: ^1.0.0
+    version: ^1.2.0
